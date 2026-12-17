@@ -63,7 +63,7 @@ class MainActivity : Activity() {
         root.addView(TextView(this).apply { text = "Repeat interval (minutes)"; textSize = 16f }, params())
         intervalInput = EditText(this).apply {
             inputType = InputType.TYPE_CLASS_NUMBER
-            singleLine = true
+            isSingleLine = true
             textSize = 20f
             hint = "120, 180, 240 ..."
         }
